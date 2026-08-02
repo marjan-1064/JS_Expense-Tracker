@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions--Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="mylogo">
+        <h1>Expense Tracker</h1><i class="fa-solid fa-bars" id="icon"></i></section></section>
+        <div class="myleftside">
+<a href="index.html"><button id="dashboard" style="background-color:auto">Dashboard</button></a>
+     <a href="transaction.html"><button id="Transactions" style="   background-color: rgb(12, 37, 148);border-radius:5px">Transactions</button></a>
+  
+     <a href="categories.html"><button id="Categories">Categories</button></a>
+     <a href="reports.html"><button id="Reports">Reports</button></a>
+    </div>
+<div id="side1">
+    <div id="leftside3">
+<a href="index.html"><button id="dashboard" style="background-color:auto">Dashboard</button></a>
+     <a href="transaction.html"><button id="Transactions" style="   background-color: rgb(12, 37, 148);border-radius:5px">Transactions</button></a>
+    
+     <a href="categories.html"><button id="Categories">Categories</button></a>
+     <a href="reports.html"><button id="Reports">Reports</button></a>
+    </div>
+    <div id="rightside2">
+        <div class="section1-transaction">
+            <h3>Add Transaction</h3>
+            <p>Type</p>
+            <div class="income-expense">
+                <button id="income">Income</button>
+                <button id="myexpense">Expense</button>
+            </div>
+            <form class="income-form">
+                
+                <input type="number" min="1" label="number" class="number" placeholder="Income">
+                <small id="number_error" style="color:red;"></small>
+                <select class="category">
+                   
+     
+</select>
+                <input type="date" label="date" class="date" placeholder="">
+                <input type="description" label="description" placeholder="Descripton" class="description">
+                <button type="submit" class="submit-btn">Add Transaction</button>
+            </form>
+
+
+            <form class="expense-form">
+               
+                <input type="number" min="1" label="number" class="number2" placeholder="Expense">
+               <small id="number_error2" style="color:red;"></small>
+                <select class="category2">
+ 
+    
+</select>
+                <input type="date" label="date" class="date2" placeholder="">
+                <input type="description" label="description" placeholder="Descripton" class="description2">
+                <button type="submit" class="submit-btn2">Add Transaction</button>
+            </form>
+        </div>
+        <div class="section2-transaction">
+            <table class="transaction-table">
+
+    <thead>
+
+        <tr>
+            <th>ID</th>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Category</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Status</th>
+            
+        </tr>
+
+    </thead>
+
+   
+        
+                
+          <tbody id="tableBody">
+          
+</tbody>  
+        
+
+       
+
+        
+       
+
+ 
+
+</table>
+        </div>
+    </div>
+    </div>
+    <script src="common-script.js"></script>
+<script src="script.js"></script>
+<script src="category.js"></script>
+
+</body>
+</html>

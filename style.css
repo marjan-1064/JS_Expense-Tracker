@@ -1,0 +1,1306 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+ 
+}
+.myleftside{
+    display:none;
+}
+#rightside2{
+    background-color:#111827;
+}
+
+#mylogo{
+    height:100px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+      background-color: #1F2937;
+    color:white;
+    margin:0px;
+    padding: 15px;
+    border-bottom:1px solid white
+
+
+}
+#mylogo h1{
+    margin-left:20px;
+}
+#mylogo i{
+    display:none;
+}
+#side1{
+    display:flex;
+    flex-direction: row;
+    width:100%;
+    /* height:100vh; */
+background-color: rgb(55, 45, 45);
+
+    background-color:#111827;
+
+}
+#side{
+    display:flex;
+    flex-direction: row;
+    width:100%;
+    /* height:140vh; */
+
+background-color: rgb(55, 45, 45);
+background-color:#111827;
+}
+#leftside{
+    width:18%;
+   /* background-color: rgb(69, 60, 60); */
+   color: aliceblue;
+   margin:20px;
+   border-radius:20px;
+     background-color: rgb(33, 8, 8);
+      background-color: #1F2937;
+
+}
+#leftside3{
+    width:18%;
+   /* background-color: rgb(69, 60, 60); */
+     background-color: rgb(16, 15, 15);
+   color: aliceblue;
+   margin:20px;
+   border-radius:20px;
+background-color: #1F2937;
+/* background-color: #111827; */
+}
+
+#leftside2{
+    width:18%;
+   background-color: rgb(69, 60, 60);
+   color: aliceblue;
+   margin:20px;
+   border-radius:20px;
+
+}
+#leftside{
+    width:18%;
+   background-color: rgb(69, 60, 60);
+   color: aliceblue;
+    background-color: #1F2937;
+
+}
+.second-row-sections{
+    width:96%;
+}
+#rightside{
+    width:82%;
+background-color: rgb(55, 45, 45);
+color:aliceblue;
+padding:20px;
+padding-bottom: 30px;
+background-color:#111827;
+}
+#leftside{
+    display:flex;
+    flex-direction: column;   
+    align-items: left; 
+    padding-right:20px; 
+}
+#leftside3{
+    display:flex;
+    flex-direction: column;   
+    align-items: left; 
+    padding-right:20px; 
+}
+#leftside2 a button{
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+    background-color: rgb(69, 60, 60);
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+    background-color: #1F2937;
+
+}
+#leftside a button{
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+    background-color: rgb(69, 60, 60);
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+    background-color: #1F2937;
+
+}
+
+#leftside3 a button{
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+    background-color: rgb(69, 60, 60);
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+    background-color: #1F2937;
+
+}
+
+#leftside>button{
+      height:40px;
+    width:200px;
+    margin:10px;
+    background-color: rgb(69, 60, 60);
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+background-color: #1F2937;
+}
+#leftside3>button{
+      height:40px;
+    width:200px;
+    margin:10px;
+    background-color: rgb(69, 60, 60);
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+background-color: #1F2937;
+}
+ a button#dashboard{
+   background-color: rgb(96, 36, 153);
+   font-size: 15px;
+   border-radius: 5px;
+}
+button#dashboard:hover{
+   background-color: rgb(96, 36, 153);
+   font-size: 15px;
+   border-radius: 5px;
+}
+button#Transactions:hover{
+   background-color: rgb(12, 37, 148);
+   
+      border-radius:5px;
+}
+button#Add-Transaction:hover{
+  
+       background-color: rgb(30, 138, 102);
+   border-radius: 5px;
+}
+button#Categories:hover{
+  background-color: rgb(184, 123, 11);
+
+   border-radius: 5px;
+}
+button#Reports:hover{
+   background-color: rgb(147, 36, 153);
+  
+   border-radius: 5px;
+}
+button#Settings:hover{
+   background-color: rgb(39, 128, 169);
+  
+   border-radius: 5px;
+}
+button#Budget:hover{
+   background-color: rgb(210, 107, 75);
+   
+   border-radius: 5px;
+}
+
+#rightside2 h1{
+    margin-left:20px;
+    padding: 20px;
+    color:white;
+}
+#rightside2 .mydash{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    color:white;
+}
+.mydash>div{
+    width:300px;
+    height:100px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin:15px;
+    border-radius: 10px;
+    gap:10px;
+}
+.mydash>#income{
+    flex-direction: column;
+    align-items: center;
+    
+    background-color: rgb(12, 37, 148);
+
+}
+
+ .mydash>#balance{
+     flex-direction: column;
+    align-items: center;
+    background-color: rgb(76, 22, 128);
+} 
+.mydash>#expense{
+     flex-direction: column;
+    align-items: center;
+    background-color: rgb(30, 138, 102);
+} 
+.mydash>#month{
+     flex-direction: column;
+    align-items: center;
+background-color: rgb(184, 123, 11);
+}
+#second-row-sections{
+display:flex;
+flex-direction: row;
+flex-wrap: nowrap;
+width:100%;
+color:white;
+}
+#expense-overview{
+     background-color: rgb(62, 55, 55);
+     margin:20px;
+     padding:20px;
+     width:50%;
+     border-radius: 10px;
+     background-color: #2D3748;
+    
+}
+#expense-overview h3{
+    margin-bottom:20px;
+}
+#expense-section{
+     display:flex;
+    flex-direction: row;
+    gap:35px;
+    width:100%;
+    
+   
+}
+#expense-section1{
+    color:white;
+    border-radius:50%;
+ 
+    height:200px;
+    width:200px;
+    
+}
+#expense-section1::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: rgb(62, 55, 55);
+    border-radius: 50%;
+    background-color: #374151;
+}
+#expense-section1 h3,#expense-section1 p{
+z-index:1;
+}
+#expense-section1{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+#expense-section2{
+    display:flex;
+    flex-direction:column;
+    
+   gap:7px;
+}
+#expense-section2 li{
+    display:flex;
+    flex-direction: row;
+width:100%;
+    
+}
+#percent-food,#percent-shopping,#percent-bills,#percent-others,#percent-transport{
+    width:20%;
+  
+}
+
+
+#expense-name{
+    width:80%;
+    margin-right:25px;
+}
+
+    #food i{
+        color:#4CAF50;
+    }
+#shopping i{
+color:#2196F3;
+
+
+}
+#transport i{
+color:#FFC107;
+}
+#bills i{
+color:#F44336;
+}
+#others i{
+color:#7e921d;
+}
+
+#transactions{
+    background-color: rgb(62, 55, 55);
+     margin:20px;
+     padding:20px;
+     width:50%;
+     border-radius: 10px;
+     background-color: #2D3748;
+    
+}
+#transact{
+    display: flex;
+    justify-content: space-between;
+}
+button#viewtransactions{
+border:none;
+background-color: transparent;
+color:#2196F3;
+font-size: 16px;
+}
+button#viewtransactions:hover{
+    color:#8f4bcf;
+}
+
+#transactions h3{
+    margin-bottom:20px;
+}
+
+#list-transactions{
+    width:90%;
+  
+}
+#list-transactions{
+    width: 100%;
+}
+.third-row-section{
+    color:white;
+}
+
+.transaction-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.name-item{
+    margin: 0;
+    flex: 1;
+}
+
+.percent-item{
+    margin: 0;
+    white-space: nowrap;
+}
+
+#expense-name2{
+    width:55%;
+}
+
+
+
+.third-row-section{
+    display:flex;
+    flex-direction:column;
+    width:96%;
+    background-color: rgb(62, 55, 55) ;
+    gap:30px;
+    padding:20px;
+    margin:20px;
+    margin-right: 20px;
+    border-radius: 10px;
+    background-color: #2D3748;
+}
+.third-row-section li{
+    display:flex;
+    flex-direction:row;
+
+}
+
+.expense-name3{
+    width:80%;
+}
+.expense-name4{
+    width:80%;
+}
+.expense-name5{
+    width:80%;
+}
+.expense-name6{
+    width:80%;
+}
+.expense-name7{
+    width:80%;
+}
+.progress{
+    width:50%;
+    height:20%;
+    background-color: #1e8a66;
+}
+.percent3{
+    width:30%;
+   
+}
+.expense-name3::after{
+    content:"";
+    display:block;
+    position:relative;
+    /* width:80%; */
+    height:35%;
+    background-color: var(--color);
+    border-radius:10px;
+    margin-top:10px;
+   
+    
+}
+.expense-name3.animate::after{
+    animation: grow3 1s ease forwards;
+}
+@keyframes grow3 {
+    from{
+       width:0%; 
+    }
+    to{
+width:var(--progress);
+    }
+    
+}
+.expense-name4::after{
+    content:"";
+    display:block;
+    position:relative;
+    /* width:70%; */
+    height:35%;
+    background-color: #e8d229;
+    border-radius:4px;
+    margin-top:10px;
+   
+}
+.expense-name4.animate4::after{
+     animation: grow4 1s ease forwards;
+}
+@keyframes grow4 {
+    from{
+       width:0%; 
+    }
+    to{
+width:var(--progress4);
+    }
+    
+}
+.expense-name5::after{
+    content:"";
+    display:block;
+    position:relative;
+  
+    height:35%;
+    background-color: #204291;
+    border-radius:4px;
+    margin-top:10px;
+    
+    
+}
+.expense-name5.animate5::after{
+     animation: grow5 1s ease forwards;
+}
+@keyframes grow5 {
+    from{
+       width:0%; 
+    }
+    to{
+width:var(--progress5);
+    }
+    
+}
+
+.expense-name6::after{
+    content:"";
+    display:block;
+    position:relative;
+    
+    height:35%;
+    background-color: #952e20;
+    border-radius:4px;
+    margin-top:10px;
+  
+    
+}
+.expense-name6.animate6::after{
+     animation: grow6 1s ease forwards;
+}
+@keyframes grow6 {
+    from{
+       width:0%; 
+    }
+    to{
+width:var(--progress6);
+    }
+    
+}
+.expense-name7::after{
+    content:"";
+    display:block;
+    position:relative;
+   
+    height:35%;
+    background-color: #1e8a47;
+    border-radius:4px;
+    margin-top:10px;
+    
+    
+}
+.expense-name7.animate7::after{
+     animation: grow7 1s ease forwards;
+}
+
+@keyframes grow7 {
+    from{
+       width:0%; 
+    }
+    to{
+width:var(--progress7);
+    }
+    
+}
+.percent3{
+    width:30%;
+}
+#rightside2{
+   
+    width:85%;
+    background-color: rgb(55, 45, 45);
+}
+.section1-transaction{
+    width:90%;
+    padding:20px;
+    margin:20px;
+    background-color: rgb(69, 60, 60);
+    background-color: #374151;
+    color:#fff;
+    border-radius: 5px;
+
+}
+.section1-transaction h3{
+    color:#fff;
+}
+.section1-transaction p{
+margin-top:10px;
+color:#fff;
+
+}
+
+.income-expense{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    padding:20px;
+    
+
+}
+.income-expense button{
+    width:50%;
+    height:40px;
+    margin:10px;
+}
+   
+     
+
+.income-expense #myexpense {
+    color: #fff;
+    border-radius: 3px;
+    /* border:none; */
+    background-color:#b87b0b;
+    box-shadow:0 0 20px #dfa334;
+    transition:all .3s ease;
+    /* border:2px soild #2c3444; */
+
+}
+.income-expense #income{
+    background-color: #b28228;
+    border-radius: 3px;
+    /* border:none; */
+    color:#fff;
+    background-color: #1e8a66;
+     box-shadow:0 0px 20px rgba(34, 197, 94, 0.719);
+    transition:all 0.3s ease ;
+}
+#income:hover{
+     transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(34, 197, 94, 0.719);
+     border: 2px solid #fff;
+     background-color: #064e3b;
+}
+#myexpense:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(236, 207, 19, 0.9) ;
+     border:2px solid #fff; 
+     background-color: #f5a1064d;
+
+}
+.income-form{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    font-family: 'poppins', sans-serif;
+    border-radius:5px;
+}
+.expense-form{
+     display:flex;
+    flex-direction: column;
+    gap:10px;
+    font-family: 'poppins', sans-serif;
+    display:none;
+
+}
+.expense-form select{
+     height: 40px;
+    outline:none;
+    border:none;
+    border-radius:2px;
+    
+}
+.income-form select{
+    height: 40px;
+    outline:none;
+    border:none;
+    border-radius:2px;
+}
+.expense-form input{
+    height:40px;
+    padding: 10px;
+    border:none;
+}
+.income-form input{
+    height:40px;
+    padding: 10px;
+    border:none;
+    border-radius:2px;
+
+}
+.expense-form input:focus{
+     outline:none;
+    border:2px solid rgb(197,173,32);
+}
+.income-form input:focus{
+    outline:none;
+    border:2px solid rgb(197,173,32);
+}
+.income-form select:focus{
+    border:2px solid rgb(197, 173, 32);
+}
+
+.expense-form select:focus{
+    border:2px solid rgb(197, 173, 32);
+}
+.expense-form select::placeholder{
+    padding: 10px;
+}
+.income-form select::placeholder{
+    padding: 10px;
+}
+
+
+.expense-form input::placeholder{
+    padding:10px;
+    height:40px;
+}
+
+.income-form input::placeholder{
+    padding:10px;
+    height:40px;
+}
+.section2-transaction{
+    width:90%;
+    padding:20px;
+    margin:20px;
+    padding-bottom:30px;
+}
+.expense-form button{
+    height:40px;
+    background-color: #4c1680;
+     box-shadow: 0 8px 20px rgba(126, 24, 221, 0.78);
+    border: none;
+    border-radius: 3px;
+    color:white;
+    transition:all 0.3s ease;
+}
+.income-form button{
+    height:40px;
+    background-color: #4c1680;
+     box-shadow: 0 8px 20px rgba(126, 24, 221, 0.78);
+    border: none;
+    border-radius: 3px;
+    color:white;
+    transition:all .3s ease;
+}
+.income-form button:hover,.expense-form button:hover{
+    transform:translateY(-2px);
+    box-shadow: 0 8px 20px rgba(126, 24, 221, 0.78);
+    border:2px solid #fff;
+}
+.transaction-table{
+    /* padding:10px; */
+    /* width:100%; */
+    border-collapse:collapse;
+    margin-top:25px;
+    background:#111827;
+    border-radius:12px;
+    overflow:hidden;
+    background-color: #374151;
+    width:100%;
+    margin-bottom:30px;
+    /* padding:20px;  */
+}
+
+.transaction-table th{
+    background:#7C3AED;
+    color:white;
+    padding:15px;
+    text-align:left;
+}
+
+.transaction-table td{
+    padding:15px;
+    border-bottom:1px solid #2c3444;
+    color:white;
+}
+
+.transaction-table tbody tr:hover{
+    background:#1F2937;
+}
+
+.edit-btn{
+    background:#3B82F6;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.delete-btn{
+    background:#EF4444;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit-btn:hover{
+    background:#2563EB;
+}
+#tableBody{
+    color:white;
+}
+.delete-btn:hover{
+    background:#DC2626;
+}
+#add_category1,
+#add_category2{
+    margin-top:30px;
+    height:40px;
+    width:120px;
+    border:none;
+    border-radius:8px;
+    background:#10b981;
+    color:#fff;
+    border:2px solid transparent;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .3s ease;
+    
+}
+
+#add_category1:hover,
+#add_category2:hover{
+     background:#064e3b;
+    border-color:#10b981;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(34,197,94,.35);
+}
+
+#add-category-input1,#add-category-input2{
+    /* display:none; */
+    margin-bottom:15px;
+    padding:7px;
+    height:40px;
+    width:200px;
+    border-radius:10px;
+    border:2px solid #b28228;
+    outline:none;
+}
+
+#list-transactions li{
+    display:flex;
+    width:55%;
+}
+#list-transactions p{
+    width:35%;
+}
+#list-transactions h4{
+    width:20%;
+}
+#category-name-wrt-expense,
+#category-name-wrt-income{
+    list-style: none;
+    padding: 20px;
+    margin: 20px;
+      background-color: #111827;
+}
+#category-name-wrt-expense{
+    background-color: #111827;
+}
+
+#category-name-wrt-expense h3,
+#category-name-wrt-income h3{
+      padding-top: 15px;
+      padding-left:15px;
+    /* margin-top: 10px; */
+    font-weight: bold;
+    font-size: 22px;
+    color: #fff;
+}
+.category-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #2f2f2f;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.category-item:hover{
+    background: #3d3d3d;
+    transform: translateX(5px);
+}
+
+.category-title{
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+.category-amount{
+    font-size: 15px;
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+
+#rightside h2{
+    font-size: 23px;
+    color:#DC2626
+}
+
+#mycategories{
+    width:100%;
+    background-color: #2c3444;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+}
+#rightside2{
+    background-color:#111827;
+    
+    
+}
+#reports-section{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    padding:20px 20px 20px 0px;
+}
+#reports-section input{
+    height:40px;
+    width:200px;
+    border-radius:7px;
+    padding:10px;
+    outline:none;
+    border:1px solid pink;
+}
+@media(max-width:1400px){
+  .mydash>div{
+    width:200px;
+    height:100px;}
+}
+@media(max-width:1236px){
+    #leftside a button{
+         height:40px;
+    max-width:190px;
+   
+    }
+    #second-row-sections{
+        display:flex;
+        flex-direction:column;
+        width:100%;
+    }
+    #expense-overview{
+        width:95%;
+    }
+   
+    #transactions{
+        width:95%;
+        /* border-radius:20px; */
+    }
+    .third-row-section{
+        margin:15px;
+      
+    }
+  .mydash>div{
+    width:200px;
+    height:100px;}
+}
+@media(max-width:1100px){
+      .mydash{
+    justify-content: center;
+}
+    #side1{
+        height:auto;
+    }
+    #leftside{
+        width:30%;
+    }
+    #rightside{
+        width:70%;
+    }
+    #rightside2{
+        width:70%;
+    }
+    #leftside{
+        margin:10px;
+    }
+  
+    #rightside2{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        /* margin:10px; */
+        padding:10px;
+    }
+    .section1-transaction{
+        width:90%;
+        /* margin:10px; */
+    }
+    .section2-transaction{
+       /* background-color: #453c3c; */
+       border-radius: 5px;
+       
+       display:flex;
+       justify-content: center;
+       align-items: center;
+width:90%;
+
+    }
+    .transaction-table{
+        width:100%;
+    }
+
+   
+
+    .transaction-table th{
+        padding:10px;
+    }
+    .transaction-table td{
+        padding: 10px;
+    }
+}
+@media(max-width:920px){
+    
+   #rightside2{
+    width:100%;
+    /* margin:10px; */
+  }
+  .myleftside{
+display: none;
+    width:30%;
+  
+  }
+  #leftside3{
+    display:none;
+  }
+  #rightside2{
+    width:100%;
+  }
+
+#leftside2 a button{
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+     background-color: rgb(33, 8, 8);
+  background-color: #1F2937;
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+
+}
+.myleftside a button{
+    
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+    background-color: rgb(33, 8, 8);
+    background-color: #1F2937;
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+
+}
+.section2-transaction{
+   
+  
+      overflow-x: auto;
+     
+     margin:0;
+     padding:0;
+       padding-bottom: 70px;
+
+}
+.transaction-table {
+   
+     /* padding:0;
+     margin: 0; */
+}
+table{
+    padding:0;
+    margin:0;
+    border-collapse: collapse;
+    width:100%;
+      min-width: 700px;  
+}
+ .transaction-table th{
+    /* padding:0px; */
+    overflow-x: auto;
+
+
+ }
+ .section2-transaction{
+    display:block;
+    overflow-x:auto;
+      padding-bottom: 100px;
+ }
+ #mycategories{
+    padding-bottom:100px;
+ }
+}
+@media(max-width:649px){
+.mydash{
+    justify-content: center;
+}
+
+  #rightside{
+    width:70%;
+  }
+   #rightside2{
+    width:100%;
+    /* margin:10px; */
+  }
+  .myleftside{
+display: none;
+    /* width:30%;
+margin:5px; */
+    /* margin-left:5px; */
+    
+  }
+  #leftside3{
+    display: none;
+     width:30%;
+margin:5px;
+  }
+  #leftside{
+     width:30%;
+margin:5px;
+  }
+
+#expense-section{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin:10px; */
+}
+#expense-section1{
+    /* width:100%; */
+    height:150px;
+    width:150px;
+}
+#expense-section2{
+    justify-content: center;
+    align-items: center;
+/* width:60%; */
+}
+
+#expense-section1::before{
+   content:"";
+    height:100px;
+    width:100px;
+}
+
+ #second-row-sections{
+    margin:0px;
+    padding:0px;
+
+ }
+
+
+
+ .section2-transaction{
+   padding:0px;
+ }
+
+ .myleftside{
+   
+position:absolute;
+top:3;
+    display:none;
+    flex-direction: column;
+     z-index: 1000;
+    width:100%;
+    height:100%;
+   background-color: rgb(33, 8, 8);
+   background-color: #1F2937;
+   border-top:2px solid #c0bbbb;
+    padding:20px;
+    margin-top:1px;
+     
+    transition:all  1s ease; 
+  
+  
+}
+ 
+#leftside2 a button{
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+     background-color: rgb(33, 8, 8);
+  background-color: #1F2937;
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+    
+
+}
+.myleftside a button{
+    
+    text-decoration: none;
+      height:40px;
+    width:200px;
+    width:100%;
+    margin:10px;
+    background-color: rgb(33, 8, 8);
+    background-color: #1F2937;
+    color: aliceblue;
+    border:none;
+    font-size: 15px;
+border-bottom:2px solid white;
+
+}
+.section2-transaction{
+      overflow-x: auto;
+     margin:0;
+     padding:0;
+       padding-bottom: 70px;
+
+}
+
+table{
+    padding:0;
+    margin:0;
+    border-collapse: collapse;
+    width:100%;
+      min-width: 700px;  
+}
+ .transaction-table th{
+    /* padding:0px; */
+    overflow-x: auto;
+
+
+ }
+ .section2-transaction{
+    display:block;
+    overflow-x:auto;
+      padding-bottom: 100px;
+ }
+ 
+ #mycategories{
+    padding-bottom:100px;
+ }
+ 
+#add-category-input1,#add-category-input2{
+    /* display:none; */
+    margin-top:10px;
+    margin-bottom:10px;
+    padding:7px;
+    height:40px;
+    width:200px;
+    border-radius:10px;
+    border:2px solid #b28228;
+    outline:none;
+}
+#add_category1,
+#add_category2{
+    margin-top:5px;
+    margin-bottom:10px;
+}
+#mylogo h1{
+    margin-left:15px;
+}
+#mylogo i{
+    display:block;
+    font-size:30px;
+    margin-right:10px;
+}
+#expense-overview{
+    width:95%;
+    margin:4px;
+}
+#transactions{
+    width:95%;
+    margin:4px;
+}}
+@media(max-width:365px){
+    #mylogo h1{
+        font-size:30px;
+    }
+    #mylogo i{
+        font-size:25px;
+    }
+    .category-item{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px;
+    padding: 12px 12px;
+    margin-bottom: 10px;
+    background: #2f2f2f;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+}

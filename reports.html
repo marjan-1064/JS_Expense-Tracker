@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports--</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reports-style.css" class="css">
+</head>
+<body>
+
+    <section id="mylogo">
+        <h1>Expense Tracker</h1><i class="fa-solid fa-bars" id="icon"></i></section></section>
+        <div class="myleftside">
+        
+     <a href="index.html"><button id="dashboard" >Dashboard</button></a>
+     <a href="transaction.html"><button id="Transactions">Transactions</button></a>
+     <!-- <a href="add-transaction.html"><button id="Add-Transaction">Add Transaction</button></a> -->
+     <a href="categories.html"><button id="Categories">Categories</button></a>
+    <a href="reports.html"><button id="Reports" style=" background-color: rgb(147, 36, 153);
+  
+   border-radius: 5px;">Reports</button></a>
+     
+    
+    </div>
+    <div id="side1">
+    <div id="leftside3">
+        
+     <a href="index.html"><button id="dashboard" >Dashboard</button></a>
+     <a href="transaction.html"><button id="Transactions">Transactions</button></a>
+    
+     <a href="categories.html"><button id="Categories">Categories</button></a>
+ <a href="reports.html"><button id="Reports" style=" background-color: rgb(147, 36, 153);
+  
+   border-radius: 5px;">Reports</button></a>
+    
+    </div>
+    <div id="rightside2">
+        <section class="reports">
+            <div id="report-heading"><h1>Reports</h1></div>
+            <div id="date-report">
+                <input type="text" id="dateRange" placeholder="Select Date Range">
+            </div>
+        </section>
+        <section class="Total-Transactions">
+            
+        </section>
+        <section class="bar-chart">
+
+        </section>
+         <section class="bar-chart2">
+
+        </section>
+        <canvas class="actual-barchart"></canvas>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="common-script.js"></script>
+<script src="report-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    color:#fff;
+}
+#dateRange{
+    height:40px;
+    border-radius:5px;
+    padding:10px;
+    outline:none;
+    border:none;
+}
+.Total-Transactions,.bar-chart,.bar-chart2{
+    padding:20px;
+    margin-left:20px;
+    margin:20px;
+}
+.Total-Transactions{
+    background-color:#2d3748;
+}
+.bar-chart,.bar-chart2{
+    background-color:#2d3748;
+}
+.Total-Transactions h2,h3{
+padding:20px;
+}
+#rightside2{
+    display: block;
+    padding:20px;
+    margin:0;
+}
+.reports #date-report{
+padding:6px;
+align-items: center;
+}
+
+.reports{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+     /* padding: 20px; */
+     margin:0;
+    /* margin-left:20px;  */
+}
+.date-buttons{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+}
+.date-buttons button{
+    height:40px;
+    width:200px;
+       background:#00E5FF;
+    color:#000;
+    border:none;
+    box-shadow:0 0 10px #00E5FF;
+}
+@media(max-width:700px){
+    #rightside2{
+        padding-bottom:80px;
+    }
+    .reports{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     /* padding: 20px; */
+     margin:0;
+    /* margin-left:20px;  */
+}
+}
